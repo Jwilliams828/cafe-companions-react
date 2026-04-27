@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Titan+One&family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    background: #fff9f0;
+    background-image: repeating-linear-gradient(45deg, #ffe8d4 0px,#ffe8d4 2px, #fff9f0 2px, #fff9f0 8px);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+.cafe-header{
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+}
+.cafe-header h1{
+    font-family: 'Titan One', cursive;
+    font-size: 52px;
+    font-weight: bold;
+    color: #e0a158;
+    text-shadow: 3px 3px 0 #ffd89e;
+    background: white;
+    display: inline-block;
+    padding: 10px 10px;
+    border-radius: 100px;
+    border-radius: 100px;
+    box-shadow: 0 8px 0 #f3c28b;
+    transform: rotate(-1deg);
+    letter-spacing: 2px;
+}
+.cafe-header h1 span{
+    display: inline-block;
+    animation: bounce 2s infinite;
+}
+.cafe-header h1 span:first-child{
+    animation-delay: 0s;
+}
+.cafe-header h1 span:last-child{
+    animation-delay: 0.3s;
+}
+
+@keyframes bound{
+    0%, 100% { transform: translateY(0);}
+    50% {transform: translateY(-5px);}
+}
+
+.cafe-header p{
+    color: #bc8a5a;
+    font-size: 20px;
+    margin-top: 12px;
+    background: #fff3e0;
+    display: inline-block;
+    padding: 6px 18px;
+    border-radius: 50px;
+    font-style: italic;
+    border: 2px dotted #f5cd94;
+}
+.card-grid{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+.companion-card{
+    background: white;
+    width: 270px;
+    border-radius: 40px 40px 50px 50px;
+    padding: 25px 18px 22px;
+    text-align: center;
+    transition: all 0.2s ease;
+    box-shadow: 8px 8px 0 #f3c28b;
+    border: 3px solid #fad89d;
+    position: relative;
+    background: #ffffff;
+}
+.companion-card:hover{
+    transform: translate(-4px, -4px);
+    box-shadow: 12px 12px 0 #e8b06e;
+}
+.companion-card::before{
+    content: "✦";
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    font-size: 24px;
+    color: #f5bc70;
+    transform: rotate(-15deg);
+}
+.companion-card::after{
+    content: "✦";
+    position: absolute;
+    bottom: -10px;
+    right: -10px;
+    font-size: 24px;
+    color: #f5bc70;
+    transform: rotate(15deg);
+}
+.customer-image{
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 10px;
+    background: #fff4e8;
+    border-radius: 50%;
+    padding: 12px;
+    border: 3px dashed #f5cd94;
+    transition: all 0.2s ease;
+}
+.companion-card:hover .customer-image{
+    transform: scale(1.03);
+    border: 3px solid #f5bc70;
+}
+.customer-name{
+    font-size: 26px;
+    font-weight: bold;
+    color: #d48c4a;
+    margin-top: 8px;
+    margin-bottom: 6px;
+    display: block;
+    letter-spacing: 0.5px;
+    text-align: center;
+    border-bottom: 3px dotted #ffe0b5;
+}
+.customer-animal{
+    font-size:13px;
+    background: #fff0e0;
+    display: block;
+    padding: 4px 14px;
+    border-radius: 30px;
+    color: #bc7a3e;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    font-weight: bold;
+    border: 1px solid #f5cd94;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+
+}
+.drink{
+    background: #fef0e0;
+    display: block;
+    padding: 5px 14px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #bc7a3e;
+    margin: 10px auto 8px;
+    border: 2px solid #fad89d;
+    font-family: monospace;
+    width: fit-content;
+}
+.order-note{
+    font-size: 12px;
+    color: #9b6e48;
+    font-style: italic;
+    background: #fff9f0;
+    padding: 8px 10px;
+    border-radius: 20px;
+    margin: 8px 0;
+    border-left: 4px solid #f5bc70;
+    text-align: left;
+}
+.mood{
+    margin-top: 10px;
+    font-size: 13px;
+    color: #d48c4a;
+    background: #fff4e8;
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 30px;
+    font-weight: bold;
+    border: 1px solid #ffe0b5;
+}
